@@ -12,7 +12,7 @@ SCLanguage.PrintWithNewLine("Hello, world!");
 
 (recommended) **Second option**:
 Write in the terminal
-```bash 
+```bash
 dotnet add package FriendlyCsharp
 ```
 # Main namespaces:

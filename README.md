@@ -12,11 +12,11 @@ SCLanguage.PrintWithNewLine("Hello, world!");
 
 (recommended) **Second option**:
 Write in the terminal
-```
+```bash 
 dotnet add package FriendlyCsharp
 ```
 # Main namespaces:
-**SC.Basics**
-**SC.Generics**
-**SC.Maths**
+ **SC.Basics**
+ **SC.Generics**
+ **SC.Maths**
 ### <a href="https://github.com/dtkmn27/SCLang/blob/main/LICENSE"> MIT License </a>

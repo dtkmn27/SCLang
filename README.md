@@ -16,7 +16,7 @@ Write in the terminal
 dotnet add package FriendlyCsharp
 ```
 # Main namespaces:
- **SC.Basics**
- **SC.Generics**
- **SC.Maths**
+1. **SC.Basics**
+2. **SC.Generics**
+3. **SC.Maths**
 ### <a href="https://github.com/dtkmn27/SCLang/blob/main/LICENSE"> MIT License </a>

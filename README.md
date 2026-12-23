@@ -19,4 +19,4 @@ dotnet add package FriendlyCsharp
 **SC.Basics**
 **SC.Generics**
 **SC.Maths**
-<a href="https://github.com/dtkmn27/SCLang/blob/main/LICENSE"> MIT License </a>
+### <a href="https://github.com/dtkmn27/SCLang/blob/main/LICENSE"> MIT License </a>

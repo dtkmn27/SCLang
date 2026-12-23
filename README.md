@@ -6,9 +6,9 @@ SCLanguage.PrintWithNewLine("Hello, world!");
 ```
 # Get started
 **First option**:
-1.Install <a href="https://github.com/dtkmn27/SCLang/raw/main/Libraries.zip" download> Libraries.zip. </a>
-2.Extract the Libraries.zip.
-3.Move the Libraries into your project.
+1. Install <a href="https://github.com/dtkmn27/SCLang/raw/main/Libraries.zip" download> Libraries.zip. </a>
+2. Extract the Libraries.zip.
+3. Move the Libraries into your project.
 
 (recommended) **Second option**:
 Write in the terminal
